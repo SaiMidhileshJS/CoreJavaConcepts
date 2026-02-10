@@ -1,6 +1,8 @@
 package simpleJavaPrograms;
 
+import java.util.ArrayList;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 
 public class CharacterCount {
@@ -25,8 +27,12 @@ public class CharacterCount {
 
 				characters.add(newStringText.charAt(i) + " = " + count);
 			}
+			
 
 		}
+		
+		List<String> sortedCharacters = new ArrayList<String>(characters);
+		System.out.println(sortedCharacters.getFirst());
 
 		return characters;
 	}
@@ -34,7 +40,7 @@ public class CharacterCount {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
-		System.out.println(characterCount("Midhilesh"));
+		System.out.println(characterCount("I am Midhilesh"));
 	}
 
 }
